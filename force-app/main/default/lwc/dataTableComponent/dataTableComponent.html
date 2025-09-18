@@ -1,0 +1,19 @@
+<template>
+
+     <lightning-card title="Datatable Component">
+        <lightning-button label  ="Get Selected Rows" variant ='brand' onclick={handleClick}> </lightning-button>
+        <div class = "slds-p-around_medium">
+        <lightning-datatable
+        key-field="Id" columns={columnList} data ={accountsList} onrowaction={handleRowAction} onsave ={handleSave} draft-values={saveDraftValues}>
+    </lightning-datatable>
+
+    <!-- <lightning-datatable
+        key-field="Id" columns={columnList} data ={accList} hide-checkbox-column="true" show-row-number-column="true"
+        row-number-offset="0"  max-row-selection="1"  onrowselection={handleSelect}  onrowaction={handleRowAction}>
+    </lightning-datatable> -->
+
+        </div>
+
+    </lightning-card>
+    
+</template>

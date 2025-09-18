@@ -1,0 +1,68 @@
+<template>
+    <lightning-card title="Conditional Rendering">
+        <div class ="slds-p-around_medium">
+            <b> Choose your Insterest</b>
+            <div>
+                <lightning-input type="checkbox" class ="shopcheck" label ="Shopping" onchange={handleShoppingchange}></lightning-input>
+
+            </div>
+
+            <div>
+                
+              <lightning-input type="checkbox" class ="readcheck" label ="Reading" onchange={handleReadingchange} ></lightning-input>
+
+            </div>
+            
+        </div>
+
+<template lwc:if={isShoppingchoosen}>
+
+    <lightning-card title ="Shopping Sites">
+                <div class ="slds-p-around_medium">
+<ul>
+    <li>
+        <a href ="https://www.amazon.com/"> 🤷‍♂️Amazon</a>
+    </li>
+
+    <li>
+        <a href ="https://meet.google.com/landing">🧑‍🔬 Google Meet</a>
+    </li>
+
+</ul>
+
+        </div>
+
+    </lightning-card>
+
+</template>
+
+<template lwc:elseif={isReadingchoosen}>
+
+    <lightning-card title ="Reading Sites">
+                <div class ="slds-p-around_medium">
+<ul>
+    <li>
+        <a href ="https://booklinker.com/"> Booklinker</a>
+    </li>
+
+    <li>
+        <a href ="https://books2read.com/">🧑‍🔬 Book read</a>
+    </li>
+
+</ul>
+
+        </div>
+
+    </lightning-card>
+
+</template>
+
+<template lwc:else>
+    <b> Nothing Choosen </b>
+
+</template>
+
+     </lightning-card>
+    
+    
+</template>

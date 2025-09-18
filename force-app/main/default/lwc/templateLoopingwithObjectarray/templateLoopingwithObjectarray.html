@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title = "Template looping with object Array">
+        <div class ="slds-p-around_medium">
+
+            <template for:each={students} for:item="studentObj">
+                <div key ={studentObj.RollNo}>
+                    <div class ="slds-box">
+                    {studentObj.Name}
+                    {studentObj.Average}
+                    </div>
+
+                     </div>
+       </template>
+        </div>
+
+    </lightning-card>
+    
+</template>

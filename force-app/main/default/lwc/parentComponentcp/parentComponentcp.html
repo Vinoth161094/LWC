@@ -1,0 +1,17 @@
+<template>
+
+     <lightning-card title="Parent Component">
+        <div class = "slds-p-around_medium">
+        <lightning-button label ="Show me" variant = "brand" onclick ={handleClick}></lightning-button>
+        <template lwc:if={showcilck}> 
+
+                    <c-child-componentcp onclose ={handleclose}></c-child-componentcp>
+
+        </template>
+
+
+        </div>
+
+    </lightning-card>
+    
+</template>

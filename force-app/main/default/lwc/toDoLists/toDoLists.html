@@ -1,0 +1,41 @@
+<template>
+
+     <lightning-card title ="To-Do Lists">
+            <div class = "slds-p-around_medium">
+                <template lwc:if={isToDoListAva}>
+                  <template for:each={ToDoLists} for:item="item">
+                <div key ={item.taskId}>
+                    {item.taskName}
+                                <lightning-button-icon name ={item.taskId} icon-name="utility:delete" varient ="container" onclick ={handleRemoveTask}></lightning-button-icon>
+
+
+                     </div>
+</template>
+</template>
+<template lwc:else>
+    <b> You have No ToDo List Today. </b>
+</template>
+                <div>
+                    <lightning-input type ="text" label ="Enter new Task" value ={newTaskAdded} onchange ={handleTaskchange} ></lightning-input>
+
+                </div>
+
+
+            <div>
+                <lightning-button label ="Add" variant="brand" onclick ={handleAddclick}></lightning-button>
+            </div>
+
+                    <div class="slds-p-around_medium lgc-bg">
+            <lightning-button-icon icon-name="utility:settings"  alternative-text="Settings" title="Settings"></lightning-button-icon>
+            <lightning-button-icon icon-name="utility:adduser"   alternative-text="Add user" class="slds-m-left_xx-small" title="Add user"></lightning-button-icon>
+            <lightning-button-icon icon-name="utility:delete"    alternative-text="Delete"   class="slds-m-left_xx-small" title="Delete"></lightning-button-icon>
+            <lightning-button-icon icon-name="utility:save"      alternative-text="Save"     class="slds-m-left_xx-small" title="Save"></lightning-button-icon>
+            <lightning-button-icon icon-name="utility:bookmark"  alternative-text="Bookmark" class="slds-m-left_xx-small" title="Bookmark"></lightning-button-icon>
+            <lightning-button-icon icon-name="utility:zoomin"    alternative-text="Zoom in"  class="slds-m-left_xx-small" title="Zoom in"></lightning-button-icon>
+            <lightning-button-icon icon-name="utility:zoomout"   alternative-text="Zoom out" class="slds-m-left_xx-small" title="Zoom out"></lightning-button-icon>
+        </div>
+
+        </div>
+
+        </lightning-card>
+</template>

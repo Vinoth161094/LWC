@@ -1,0 +1,14 @@
+<template>
+
+    <lightning-card title="Parent slider">
+        <div class = "slds-p-around_medium">
+
+                <lightning-slider label="Volume" max="100" min = "0" type ="Horizontal" value={currentsliderValue} onchange ={sliderchange}></lightning-slider>
+
+
+
+            <c-child-slider current-sliderchild-value ={currentsliderValue}></c-child-slider>
+
+        </div>
+    </lightning-card>
+</template>

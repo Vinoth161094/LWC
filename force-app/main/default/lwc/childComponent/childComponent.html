@@ -1,0 +1,47 @@
+<template>
+
+    <lightning-card title="child Component">
+        <div class = "slds-p-around_medium">
+            <p>
+                this is a child component
+            </p>
+            <div>
+                    <!-- array -->
+             <!-- <template for:each={message} for:item="course">
+                    <div key={course.Id}>
+
+                        {course}
+
+                                    
+                    </div>
+
+
+                </template> -->
+
+<!-- object -->
+
+                <!-- {message.session}
+                {message.timing} -->
+
+                <!-- object Array -->
+
+                <template for:each={message} for:item="car">
+                    <div key={car.Id}>
+
+                        {car.brandName}
+                        {car.YearFounded}
+
+                                    
+                    </div>
+
+
+                </template>
+
+
+        </div>
+
+        </div>
+
+    </lightning-card>
+    
+</template>
